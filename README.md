@@ -1,3 +1,5 @@
+> **Moved:** new releases are published at https://github.com/wombatsoft81/Pill-Wombat. Installed apps move there by themselves with their next update; this repository gets one last release and then stops.
+
 # Pill Wombat
 
 A pill alarm for Android that keeps each dose at the same moment while you travel: alarms can follow your home
