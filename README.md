@@ -1,4 +1,4 @@
-> **Moved:** new releases are published at https://github.com/wombatsoft81/Pill-Wombat. Installed apps move there by themselves with their next update; this repository gets one last release and then stops.
+> **Moved:** new releases are published at https://github.com/wombatsoft81/Pill-Wombat. This repository never had a release.
 
 # Pill Wombat
 
